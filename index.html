@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teen Strength Finder Questionnaire | Brain Behaviour Academy</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+  <div class="brand-text">
+    <h1>Teen Strength Finder Questionnaire</h1>
+    <p>Brain Behaviour Academy</p>
+  </div>
+</header>
+
+<div class="container">
+
+  <div class="intro-card">
+    <h2>About this Assessment</h2>
+    <p>This assessment is designed to give us a clear picture of your child's strengths and areas where they may need extra support. Your input will help our coaches focus on what matters most for your teenager's growth.</p>
+    <div class="meta">
+      The form has <strong>60 questions</strong> across 6 themes. It should take about <strong>20–25 minutes</strong> to complete. Read each statement carefully and rate your child on a scale of 1 to 5 (1 = Strongly Disagree, 5 = Strongly Agree).
+    </div>
+    <p>Please sit in a quiet place, free from distractions. Be honest and think about your child's behaviour over the past few months. This is not a test of your child, but a tool to understand them better.</p>
+    <label class="name-label" for="studentName">Name of Student *</label>
+    <input type="text" id="studentName" placeholder="Enter your child's name" required>
+  </div>
+
+  <form id="questionnaire">
+    <div id="sectionsContainer"></div>
+
+    <div class="error-text" id="errorText">Please answer every question (and enter the student's name) before viewing results.</div>
+    <div class="submit-bar">
+      <button type="submit">See Strength Analysis</button>
+    </div>
+  </form>
+
+  <div id="results">
+    <div class="result-card">
+      <h2>Teen Strength Analysis Report</h2>
+      <div class="student-banner" id="studentBanner"></div>
+      <div class="overall-score">
+        <div class="big" id="overallPct">--%</div>
+        <div class="label">Overall Strength Score</div>
+      </div>
+      <div id="barsContainer"></div>
+    </div>
+
+    <div class="result-card analysis-block">
+      <h2>Detailed Analysis by Theme</h2>
+      <div id="analysisContainer"></div>
+      <div class="summary-box" id="summaryBox"></div>
+    </div>
+
+    <div class="submit-bar">
+      <button class="secondary" onclick="window.print()">Print / Save Report</button>
+      <button class="secondary" onclick="resetAssessment()">Start New Assessment</button>
+    </div>
+  </div>
+
+</div>
+
+<footer>&copy; Brain Behaviour Academy — Teen Strength Finder Questionnaire</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
